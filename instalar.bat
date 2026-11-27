@@ -2,7 +2,7 @@
 setlocal
 
 set SERVICE_NAME=CIERRE_PEDIDO_AUTOMATICO
-set SERVICE_DISPLAY_NAME=CBFCierreOVPendientesPV
+set SERVICE_DISPLAY_NAME=CBF_CierreOVPendientesPV
 set SERVICE_DESCRIPTION=Actualiza diariamente las ordenes SAP abiertas sin envio WMS y envia correo y alertas.
 set SERVICE_EXE=%~dp0CBFOrdenesPendietes.exe
 
